@@ -1,0 +1,58 @@
+Create four Markdown files for this project: "decisions.md", "rules.md", "memory.md", and "changelog.md".
+
+The project should use these files as persistent AI context.
+
+1. decisions.md
+
+Document every important technical and product decision.
+Include:
+
+- Decision title
+- Date
+- Context/problem
+- Decision taken
+- Reasoning
+- Alternatives considered
+- Impact on project
+
+2. rules.md
+
+Create project rules that AI must always follow.
+Include:
+
+- Coding standards.
+- Folder structure rules.
+- Naming conventions.
+- UI/UX consistency rules.
+- Git commit rules.
+- Security and environment variable rules.
+- Never break existing functionality unless requested.
+
+3. memory.md
+
+Create long-term project memory.
+Include:
+
+- Project overview.
+- Tech stack.
+- Features completed.
+- Pending features.
+- API endpoints.
+- Database schema summary.
+- Important business logic.
+- Known issues.
+- Future roadmap.
+
+4. changelog.md
+
+Maintain a chronological history of project changes.
+Each entry should include:
+
+- Version.
+- Date.
+- Added.
+- Changed.
+- Fixed.
+- Removed (if applicable).
+
+Use clean GitHub Markdown with headings, tables, checklists, and code blocks where useful. Make these files production-ready so an AI coding assistant can use them throughout development.
